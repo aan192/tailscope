@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailScope — Solana long-tail analytics</title>
+<style>
+ body{background:#0b1220;color:#e2e8f0;font-family:system-ui,-apple-system,
+   'Segoe UI',sans-serif;margin:0;padding:32px 20px;}
+ .wrap{max-width:980px;margin:0 auto;}
+ h1{font-size:34px;margin:0 0 4px;} h1 span{color:#4ade80;}
+ .sub{color:#94a3b8;margin-bottom:24px;}
+ .banner{background:#7f1d1d;color:#fecaca;padding:10px 14px;border-radius:8px;
+   margin-bottom:20px;font-weight:600;}
+ .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+   gap:14px;margin-bottom:28px;}
+ .card{background:#111c30;border:1px solid #1e293b;border-radius:12px;
+   padding:16px;}
+ .card .k{color:#94a3b8;font-size:13px;text-transform:uppercase;
+   letter-spacing:.06em;}
+ .card .v{font-size:26px;font-weight:700;margin-top:6px;}
+ .card .n{color:#94a3b8;font-size:13px;margin-top:4px;}
+ section{background:#111c30;border:1px solid #1e293b;border-radius:12px;
+   padding:20px;margin-bottom:20px;overflow-x:auto;}
+ h2{margin:0 0 6px;font-size:20px;} .note{color:#94a3b8;margin:0 0 14px;
+   font-size:14px;}
+ table{border-collapse:collapse;width:100%;font-size:14px;}
+ th,td{padding:7px 10px;border-bottom:1px solid #1e293b;text-align:left;
+   white-space:nowrap;}
+ th{color:#94a3b8;font-weight:600;} .num{text-align:right;}
+ .up{color:#4ade80;} .down{color:#f87171;}
+ footer{color:#64748b;font-size:13px;margin-top:8px;}
+ a{color:#4ade80;}
+</style></head><body><div class="wrap">
+<h1>Tail<span>Scope</span></h1>
+<div class="sub">Solana long-tail market analytics · generated 2026-12-11 05:41 UTC
+ · 130 unique pools scanned · Data by CoinGecko</div>
+
+<div class="cards">
+ <div class="card"><div class="k">Liquidity scanned</div>
+  <div class="v">$71.20M</div>
+  <div class="n">across 130 pools</div></div>
+ <div class="card"><div class="k">24h volume</div>
+  <div class="v">$335.33M</div>
+  <div class="n">4.71× aggregate turnover</div></div>
+ <div class="card"><div class="k">Median turnover</div>
+  <div class="v">1.80×</div>
+  <div class="n">24h volume ÷ reserves, per pool</div></div>
+ <div class="card"><div class="k">Median buy pressure</div>
+  <div class="v">54.1%</div>
+  <div class="n">of trades are buys</div></div>
+ <div class="card"><div class="k">Top-5 concentration</div>
+  <div class="v">39.5%</div>
+  <div class="n">of scanned liquidity in 5 pools</div></div>
+</div>
+<section><h2>Where the liquidity sits</h2>
+<p class="note">Scanned reserves by DEX — the tail's centre of gravity.</p>
+<svg width="640" height="216" viewBox="0 0 640 216" role="img"><text x="0" y="19" fill="#cbd5e1" font-size="13">orca</text><rect x="170" y="7" width="380" height="16" rx="3" fill="#4ade80"/><text x="558" y="19" fill="#94a3b8" font-size="13">$31.83M</text><text x="0" y="45" fill="#cbd5e1" font-size="13">raydium</text><rect x="170" y="33" width="210" height="16" rx="3" fill="#4ade80"/><text x="388" y="45" fill="#94a3b8" font-size="13">$17.56M</text><text x="0" y="71" fill="#cbd5e1" font-size="13">pumpswap</text><rect x="170" y="59" width="96" height="16" rx="3" fill="#4ade80"/><text x="274" y="71" fill="#94a3b8" font-size="13">$8.06M</text><text x="0" y="97" fill="#cbd5e1" font-size="13">raydium-clmm</text><rect x="170" y="85" width="71" height="16" rx="3" fill="#4ade80"/><text x="249" y="97" fill="#94a3b8" font-size="13">$5.99M</text><text x="0" y="123" fill="#cbd5e1" font-size="13">meteora</text><rect x="170" y="111" width="70" height="16" rx="3" fill="#4ade80"/><text x="248" y="123" fill="#94a3b8" font-size="13">$5.88M</text><text x="0" y="149" fill="#cbd5e1" font-size="13">byreal</text><rect x="170" y="137" width="13" height="16" rx="3" fill="#4ade80"/><text x="191" y="149" fill="#94a3b8" font-size="13">$1.09M</text><text x="0" y="175" fill="#cbd5e1" font-size="13">pancakeswap-v3-solana</text><rect x="170" y="163" width="7" height="16" rx="3" fill="#4ade80"/><text x="185" y="175" fill="#94a3b8" font-size="13">$560.6K</text><text x="0" y="201" fill="#cbd5e1" font-size="13">humidifi</text><rect x="170" y="189" width="2" height="16" rx="3" fill="#4ade80"/><text x="180" y="201" fill="#94a3b8" font-size="13">$96.5K</text></svg></section>
+<section><h2>Hottest pools</h2>
+<p class="note">Heat = turnover × log₁₀(unique traders + 1): fast-turning
+reserves with many distinct traders behind the flow.</p>
+<svg width="640" height="268" viewBox="0 0 640 268" role="img"><text x="0" y="19" fill="#cbd5e1" font-size="13">AU79 / SOL</text><rect x="170" y="7" width="380" height="16" rx="3" fill="#facc15"/><text x="558" y="19" fill="#94a3b8" font-size="13">5676.3</text><text x="0" y="45" fill="#cbd5e1" font-size="13">qrBTC / SOL</text><rect x="170" y="33" width="266" height="16" rx="3" fill="#facc15"/><text x="444" y="45" fill="#94a3b8" font-size="13">3974.9</text><text x="0" y="71" fill="#cbd5e1" font-size="13">HOLD / SOL</text><rect x="170" y="59" width="207" height="16" rx="3" fill="#facc15"/><text x="385" y="71" fill="#94a3b8" font-size="13">3087.6</text><text x="0" y="97" fill="#cbd5e1" font-size="13">PQC / SOL</text><rect x="170" y="85" width="191" height="16" rx="3" fill="#facc15"/><text x="369" y="97" fill="#94a3b8" font-size="13">2847.6</text><text x="0" y="123" fill="#cbd5e1" font-size="13">CLAWDE / SOL</text><rect x="170" y="111" width="117" height="16" rx="3" fill="#facc15"/><text x="295" y="123" fill="#94a3b8" font-size="13">1753.3</text><text x="0" y="149" fill="#cbd5e1" font-size="13">USOV / SOL</text><rect x="170" y="137" width="91" height="16" rx="3" fill="#facc15"/><text x="269" y="149" fill="#94a3b8" font-size="13">1358.7</text><text x="0" y="175" fill="#cbd5e1" font-size="13">SOL / USDC</text><rect x="170" y="163" width="85" height="16" rx="3" fill="#facc15"/><text x="263" y="175" fill="#94a3b8" font-size="13">1266.7</text><text x="0" y="201" fill="#cbd5e1" font-size="13">Cupsey / SOL</text><rect x="170" y="189" width="84" height="16" rx="3" fill="#facc15"/><text x="262" y="201" fill="#94a3b8" font-size="13">1255.4</text><text x="0" y="227" fill="#cbd5e1" font-size="13">UBF / SOL</text><rect x="170" y="215" width="72" height="16" rx="3" fill="#facc15"/><text x="250" y="227" fill="#94a3b8" font-size="13">1082.3</text><text x="0" y="253" fill="#cbd5e1" font-size="13">Pumpball / SOL</text><rect x="170" y="241" width="25" height="16" rx="3" fill="#facc15"/><text x="203" y="253" fill="#94a3b8" font-size="13">366.1</text></svg>
+<table><tr><th>Pool</th><th>DEX</th><th class='num'>Liquidity</th><th class='num'>24h vol</th><th class='num'>Turnover</th><th class='num'>Buy %</th><th class='num'>Traders</th><th class='num'>Δ24h</th><th class='num'>Age</th></tr><tr><td>AU79 / SOL</td><td>pumpswap</td><td class='num'>$3.2K</td><td class='num'>$4.84M</td><td class='num'>1522.5×</td><td class='num'>57%</td><td class='num'>5,347</td><td class='num down'>-100.0%</td><td class='num'>52h</td></tr><tr><td>qrBTC / SOL</td><td>pumpswap</td><td class='num'>$1.3K</td><td class='num'>$1.31M</td><td class='num'>998.5×</td><td class='num'>63%</td><td class='num'>9,572</td><td class='num down'>-98.7%</td><td class='num'>12h</td></tr><tr><td>HOLD / SOL</td><td>pumpswap</td><td class='num'>$1.5K</td><td class='num'>$1.17M</td><td class='num'>774.0×</td><td class='num'>58%</td><td class='num'>9,748</td><td class='num down'>-99.9%</td><td class='num'>32h</td></tr><tr><td>PQC / SOL</td><td>pumpswap</td><td class='num'>$1.4K</td><td class='num'>$969.2K</td><td class='num'>710.0×</td><td class='num'>70%</td><td class='num'>10,249</td><td class='num down'>-97.9%</td><td class='num'>12h</td></tr><tr><td>CLAWDE / SOL</td><td>pumpswap</td><td class='num'>$1.7K</td><td class='num'>$759.5K</td><td class='num'>446.7×</td><td class='num'>42%</td><td class='num'>8,413</td><td class='num down'>-99.8%</td><td class='num'>32h</td></tr><tr><td>USOV / SOL</td><td>pumpswap</td><td class='num'>$1.3K</td><td class='num'>$503.5K</td><td class='num'>373.3×</td><td class='num'>71%</td><td class='num'>4,363</td><td class='num down'>-100.0%</td><td class='num'>32h</td></tr><tr><td>SOL / USDC</td><td>humidifi</td><td class='num'>$96.5K</td><td class='num'>$31.94M</td><td class='num'>331.1×</td><td class='num'>45%</td><td class='num'>6,688</td><td class='num down'>-5.2%</td><td class='num'>5382h</td></tr><tr><td>Cupsey / SOL</td><td>pumpswap</td><td class='num'>$1.4K</td><td class='num'>$423.1K</td><td class='num'>308.1×</td><td class='num'>54%</td><td class='num'>11,878</td><td class='num down'>-99.9%</td><td class='num'>33h</td></tr><tr><td>UBF / SOL</td><td>pumpswap</td><td class='num'>$1.3K</td><td class='num'>$416.0K</td><td class='num'>320.8×</td><td class='num'>100%</td><td class='num'>2,363</td><td class='num down'>-100.0%</td><td class='num'>25h</td></tr><tr><td>Pumpball / SOL</td><td>pumpswap</td><td class='num'>$1.2K</td><td class='num'>$100.9K</td><td class='num'>85.2×</td><td class='num'>51%</td><td class='num'>19,890</td><td class='num down'>-95.6%</td><td class='num'>15h</td></tr><tr><td>Treasures / SOL</td><td>pumpswap</td><td class='num'>$1.2K</td><td class='num'>$116.1K</td><td class='num'>95.8×</td><td class='num'>50%</td><td class='num'>2,790</td><td class='num down'>-96.1%</td><td class='num'>20h</td></tr><tr><td>bob / SOL</td><td>pumpswap</td><td class='num'>$29.1K</td><td class='num'>$2.38M</td><td class='num'>82.0×</td><td class='num'>54%</td><td class='num'>8,606</td><td class='num up'>+651.3%</td><td class='num'>13h</td></tr></table></section>
+<section><h2>Newborn pools attracting traders</h2>
+<p class="note">Pools under 24h old, ranked by distinct traders — the earliest
+honest signal a new pool has.</p>
+<table><tr><th>Pool</th><th>DEX</th><th class='num'>Liquidity</th><th class='num'>24h vol</th><th class='num'>Turnover</th><th class='num'>Buy %</th><th class='num'>Traders</th><th class='num'>Δ24h</th><th class='num'>Age</th></tr><tr><td>Pumpball / SOL</td><td>pumpswap</td><td class='num'>$1.2K</td><td class='num'>$100.9K</td><td class='num'>85.2×</td><td class='num'>51%</td><td class='num'>19,890</td><td class='num down'>-95.6%</td><td class='num'>15h</td></tr><tr><td>BITPE / SOL</td><td>pumpswap</td><td class='num'>$92.9K</td><td class='num'>$2.30M</td><td class='num'>24.7×</td><td class='num'>58%</td><td class='num'>11,157</td><td class='num up'>+566.8%</td><td class='num'>12h</td></tr><tr><td>PQC / SOL</td><td>pumpswap</td><td class='num'>$1.4K</td><td class='num'>$969.2K</td><td class='num'>710.0×</td><td class='num'>70%</td><td class='num'>10,249</td><td class='num down'>-97.9%</td><td class='num'>12h</td></tr><tr><td>MOONCAT / WBTC</td><td>pumpswap</td><td class='num'>$77.0K</td><td class='num'>$3.84M</td><td class='num'>49.8×</td><td class='num'>56%</td><td class='num'>10,079</td><td class='num up'>+1370.3%</td><td class='num'>5h</td></tr><tr><td>qrBTC / SOL</td><td>pumpswap</td><td class='num'>$1.3K</td><td class='num'>$1.31M</td><td class='num'>998.5×</td><td class='num'>63%</td><td class='num'>9,572</td><td class='num down'>-98.7%</td><td class='num'>12h</td></tr><tr><td>bob / SOL</td><td>pumpswap</td><td class='num'>$29.1K</td><td class='num'>$2.38M</td><td class='num'>82.0×</td><td class='num'>54%</td><td class='num'>8,606</td><td class='num up'>+651.3%</td><td class='num'>13h</td></tr><tr><td>CLAVTOSHI / SOL</td><td>pumpswap</td><td class='num'>$61.0K</td><td class='num'>$1.11M</td><td class='num'>18.3×</td><td class='num'>68%</td><td class='num'>7,147</td><td class='num down'>-11.6%</td><td class='num'>3h</td></tr><tr><td>SC / SPCXx</td><td>raydium</td><td class='num'>$35.4K</td><td class='num'>$1.41M</td><td class='num'>39.7×</td><td class='num'>59%</td><td class='num'>6,046</td><td class='num up'>+895.1%</td><td class='num'>22h</td></tr></table></section>
+<section><h2>Segments</h2>
+<p class="note">Newborn &lt;24h · deep &amp; active ≥$100K &amp; turnover ≥1× ·
+thin &amp; hot &lt;$25K &amp; turnover ≥5× · quiet turnover &lt;0.2× ·
+otherwise mid-tail.</p>
+<svg width="640" height="138" viewBox="0 0 640 138" role="img"><text x="0" y="19" fill="#cbd5e1" font-size="13">newborn</text><rect x="170" y="7" width="380" height="16" rx="3" fill="#38bdf8"/><text x="558" y="19" fill="#94a3b8" font-size="13">53 pools</text><text x="0" y="45" fill="#cbd5e1" font-size="13">mid-tail</text><rect x="170" y="33" width="201" height="16" rx="3" fill="#38bdf8"/><text x="379" y="45" fill="#94a3b8" font-size="13">28 pools</text><text x="0" y="71" fill="#cbd5e1" font-size="13">deep &amp; active</text><rect x="170" y="59" width="179" height="16" rx="3" fill="#38bdf8"/><text x="357" y="71" fill="#94a3b8" font-size="13">25 pools</text><text x="0" y="97" fill="#cbd5e1" font-size="13">thin &amp; hot</text><rect x="170" y="85" width="100" height="16" rx="3" fill="#38bdf8"/><text x="278" y="97" fill="#94a3b8" font-size="13">14 pools</text><text x="0" y="123" fill="#cbd5e1" font-size="13">quiet</text><rect x="170" y="111" width="72" height="16" rx="3" fill="#38bdf8"/><text x="250" y="123" fill="#94a3b8" font-size="13">10 pools</text></svg></section>
+<footer>Data by <a href="https://www.coingecko.com/en/api">CoinGecko</a> ·
+onchain endpoints, network <code>solana</code> · TailScope is read-only
+analytics, not financial advice.</footer>
+</div></body></html>
